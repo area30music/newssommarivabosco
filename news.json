@@ -5,7 +5,23 @@
     "title": "Aggiornamenti in tempo reale dal comune e dalle iniziative del territorio di Sommariva del Bosco",
     "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.comune.sommarivadelbosco.cn.it/",
-    "pubDate": "2026-12-22T23:40:05.684666"
+    "pubDate": "2026-12-23T04:54:49.149979"
+  },
+  {
+    "source": "TargatoCN",
+    "category": "Eventi",
+    "title": "Lazio, festa Supercoppa divisa tra Roma e Milano. E Gattuso 'chiama' i tifosi allo stadio: \"Spero tornino, un peccato non vivere questo momento\"",
+    "image": "https://images.unsplash.com/photo-1508385082359-f38ae991e8f2?auto=format&fit=crop&w=800&q=80",
+    "link": "https://www.targatocn.it/2026/12/23/leggi-notizia/articolo/lazio-festa-supercoppa-divisa-tra-roma-e-milano-e-gattuso-chiama-i-tifosi-allo-stadio-spero-to.html",
+    "pubDate": "Wed, 23 Dec 2026 02:00:51 +0100"
+  },
+  {
+    "source": "TargatoCN",
+    "category": "Cronaca",
+    "title": "Intesa nel centrosinistra, ma +Europa rompe sull'Ucraina. Ora primarie al centro del dibattito",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    "link": "https://www.targatocn.it/2026/12/23/leggi-notizia/articolo/intesa-nel-centrosinistra-ma-europa-rompe-sullucraina-ora-primarie-al-centro-del-dibattito.html",
+    "pubDate": "Wed, 23 Dec 2026 00:37:55 +0100"
   },
   {
     "source": "TargatoCN",
@@ -14,22 +30,6 @@
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.targatocn.it/2026/12/23/leggi-notizia/articolo/a-natale-2-italiani-su-3-con-fastidi-gastrointestinali-i-5-consigli-salva-intestino-per-le-feste.html",
     "pubDate": "Wed, 23 Dec 2026 00:17:29 +0100"
-  },
-  {
-    "source": "TargatoCN",
-    "category": "Cronaca",
-    "title": "Lotito show dopo il trionfo in Supercoppa Italiana: il presidente della Lazio festeggia in campo con... la 'ref-cam'",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-    "link": "https://www.targatocn.it/2026/12/23/leggi-notizia/articolo/lotito-show-dopo-il-trionfo-in-supercoppa-italiana-il-presidente-della-lazio-festeggia-in-campo-con.html",
-    "pubDate": "Wed, 23 Dec 2026 00:03:00 +0100"
-  },
-  {
-    "source": "TargatoCN",
-    "category": "Cronaca",
-    "title": "Un 2026 all'insegna della sicurezza e dell'innovazione: gli auguri di Giobatech alle imprese della Granda",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-    "link": "https://www.targatocn.it/2026/12/23/leggi-notizia/argomenti/copertina-2/articolo/un-2026-allinsegna-della-sicurezza-e-dellinnovazione-gli-auguri-di-giobatech-alle-imprese-della-g.html",
-    "pubDate": "Wed, 23 Dec 2026 00:00:00 +0100"
   },
   {
     "source": "Gazzetta d'Alba",
@@ -58,6 +58,14 @@
   {
     "source": "IdeaWebTV",
     "category": "Cronaca",
+    "title": "Sfoglia la rivista IDEA",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    "link": "https://www.ideawebtv.it/2026/12/23/sfoglia-la-rivista-idea/",
+    "pubDate": "Wed, 23 Dec 2026 02:31:54 +0000"
+  },
+  {
+    "source": "IdeaWebTV",
+    "category": "Cronaca",
     "title": "Nuovo ospedale di Cuneo: aggiudicata la Progettazione di Fattibilità Tecnico-Economica",
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.ideawebtv.it/2026/12/22/nuovo-ospedale-di-cuneo-aggiudicata-la-progettazione-di-fattibilita-tecnico-economica/",
@@ -70,13 +78,5 @@
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.ideawebtv.it/2026/12/22/sci-alpino-gli-atleti-del-comitato-fisi-alpi-occidentali-in-evidenza-negli-slalom-del-fine-settimana/",
     "pubDate": "Tue, 22 Dec 2026 16:46:18 +0000"
-  },
-  {
-    "source": "IdeaWebTV",
-    "category": "Cronaca",
-    "title": "Alba: festeggiati i 100 anni di suor Maria Rosaria Aimo",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-    "link": "https://www.ideawebtv.it/2026/12/22/alba-festeggiati-i-100-anni-di-suor-maria-rosaria-aimo/",
-    "pubDate": "Tue, 22 Dec 2026 16:35:30 +0000"
   }
 ]
