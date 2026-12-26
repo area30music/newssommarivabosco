@@ -5,7 +5,15 @@
     "title": "Aggiornamenti in tempo reale dal comune e dalle iniziative del territorio di Sommariva del Bosco",
     "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.comune.sommarivadelbosco.cn.it/",
-    "pubDate": "2026-12-25T23:18:56.875170"
+    "pubDate": "2026-12-26T04:44:04.947873"
+  },
+  {
+    "source": "TargatoCN",
+    "category": "Cronaca",
+    "title": "St. Moritz, il ghiaccio del lago cede: turisti italiani feriti",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    "link": "https://www.targatocn.it/2026/12/26/leggi-notizia/articolo/st-moritz-il-ghiaccio-del-lago-cede-turisti-italiani-feriti.html",
+    "pubDate": "Sat, 26 Dec 2026 00:03:10 +0100"
   },
   {
     "source": "TargatoCN",
@@ -22,14 +30,6 @@
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.targatocn.it/2026/12/25/leggi-notizia/articolo/ucraina-russia-tregua-di-natale-e-scaduta-mosca-nessuna-richiesta-di-prolungare-cessate-il-fuoc.html",
     "pubDate": "Fri, 25 Dec 2026 22:01:10 +0100"
-  },
-  {
-    "source": "TargatoCN",
-    "category": "Cronaca",
-    "title": "Borgo San Dalmazzo piange Mario Fontana, fondatore delle industrie Fontauto",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-    "link": "https://www.targatocn.it/2026/12/25/leggi-notizia/argomenti/attualita/articolo/borgo-san-dalmazzo-piange-mario-fontana-fondatore-delle-industrie-fontauto.html",
-    "pubDate": "Fri, 25 Dec 2026 19:58:00 +0100"
   },
   {
     "source": "Gazzetta d'Alba",
@@ -58,6 +58,14 @@
   {
     "source": "IdeaWebTV",
     "category": "Cronaca",
+    "title": "Negozi chiusi: i commercianti consegnano le chiavi ai sindaci",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    "link": "https://www.ideawebtv.it/2026/12/26/negozi-chiusi-i-commercianti-consegnano-le-chiavi-ai-sindaci/",
+    "pubDate": "Sat, 26 Dec 2026 01:21:11 +0000"
+  },
+  {
+    "source": "IdeaWebTV",
+    "category": "Cronaca",
     "title": "È mancata l’insegnante in pensione Sabina Bergia, segretaria di Pro Natura Cuneo",
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.ideawebtv.it/2026/12/25/e-mancata-linsegnante-in-pensione-sabina-bergia-segretaria-di-pro-natura-cuneo/",
@@ -70,13 +78,5 @@
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
     "link": "https://www.ideawebtv.it/2026/12/24/aggiudicati-i-lavori-allargamento-del-tunnel-storico-del-colle-di-tenda/",
     "pubDate": "Thu, 24 Dec 2026 17:12:25 +0000"
-  },
-  {
-    "source": "IdeaWebTV",
-    "category": "Sport",
-    "title": "Volley A1/F – Cuneo fa visita a Chieri, Tikhomirova: “Ci sarà da combattere”",
-    "image": "https://images.unsplash.com/photo-1517649763962-0c6232660102?auto=format&fit=crop&w=800&q=80",
-    "link": "https://www.ideawebtv.it/2026/12/24/volley-a1-f-cuneo-fa-visita-a-chieri-tikhomirova-ci-sara-da-combattere/",
-    "pubDate": "Thu, 24 Dec 2026 17:08:26 +0000"
   }
 ]
